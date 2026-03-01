@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit your Chat</title>
+</head>
+<body>
+    <h2>Edit your chat: <%=chat._id%></h2>
+    <p>The message is sent from <b><%=chat.from%></b> to <b><%=chat.to%></b></p>
+    <br><br>
+    <form method="post" action="/user/<%=chat._id%>?_method=PUT">
+    <textarea name="msg" id="" cols="16" rows="6"><%=chat.msg%></textarea>
+    <br><br>
+    <button>Edit</button>
+    </form>
+</body>
+</html>
